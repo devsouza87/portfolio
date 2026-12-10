@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Button } from "./ui/button";
+import Image from "next/image";
 
 export function NavBar() {
   return (
@@ -7,8 +8,15 @@ export function NavBar() {
       <div className="container mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link
           href="/"
-          className="text-gray-200 text-lg font-bold tracking-wider"
+          className="text-gray-200 text-lg font-bold tracking-wider flex items-center gap-1"
         >
+          <Image
+            src="/ca-logo.svg"
+            alt="Logo CA"
+            width={32}
+            height={32}
+            priority
+          />
           PORTFOLIO
         </Link>
         <nav className="hidden items-center gap-6 text-md font-medium text-gray-400 md:flex">

@@ -8,6 +8,9 @@ const roboto = Roboto({
 
 export const metadata: Metadata = {
   title: "Portfolio",
+  icons: {
+    icon: "/ca-logo.svg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
